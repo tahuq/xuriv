@@ -1,0 +1,5 @@
+{
+  "name": "xuriv",
+  "version": "0.1.0",
+  "description": "Alarm audit checks for calendar files (typescript, single file, no dependencies)"
+}
